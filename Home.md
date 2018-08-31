@@ -21,7 +21,7 @@ Este é o repositório principal de códigos do grupo de análise de dados de mo
 * Sempre que possível indique pessoas para _issues_ que criar ou participar (opção de _assigment_).
 * Se estiver trabalhando em um _issue_, indique isso com um assigment para você.
 * Quando encerrarem um _issue_, indiquem isso (_close_).
-* Sempre que alterar códigos e comentários rode o Doxygen e verifique se houve mudanças na documentação (detalhes [[aqui|Documentação-Doxygen]]).
+
 
 ## Para começar: instalação
 1. Leia o [guia rápido do GitHub](https://help.github.com/categories/54/articles)
