@@ -1,4 +1,4 @@
-## Worflow deste repositório
+## Workflow deste repositório
 
 Este é o repositório principal de códigos do grupo de análise de dados de movimentação de Onça-Pintada. Usamos o GitHub para desenvolver colaborativamente os códigos.  
 
